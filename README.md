@@ -7,3 +7,6 @@ Siguiente fase: Supabase Auth Google, tablas y políticas RLS por membresía, in
 
 ## Vercel
 Subir el contenido de esta carpeta a un repositorio GitHub. En Vercel, Add New Project, importar el repositorio y elegir Vite. Build: npm run build; Output: dist. Deploy. No requiere variables de entorno para esta demo. Los datos siguen siendo locales.
+
+## v0.3
+Administración del curso, cambio de nombre conservando registros, enlace WhatsApp y código de invitación local. El código no permite unirse desde otros dispositivos hasta integrar Supabase.
